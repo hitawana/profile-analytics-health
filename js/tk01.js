@@ -252,7 +252,7 @@ function criarCampoDaCorrida(campo, numeroDaCorrida) {
 
   grupo.className = `grupo-de-campo grupo-de-campo--${campo.identificador}`;
   rotulo.htmlFor = identificador;
-  rotulo.textContent = campo.nome;
+  rotulo.textContent = campo.nome.replace("(Opcional)", "(opcional)");
 
   entrada.id = identificador;
   entrada.name = campo.nome;
@@ -1407,6 +1407,13 @@ function validarFormulario() {
       planilhaDeTempos.focus();
     }
   } else if (metaInvalida) {
+    const detalhesDaProva =
+      validacaoDaMeta.primeiroCampoInvalido.closest("details");
+
+    if (detalhesDaProva) {
+      detalhesDaProva.open = true;
+    }
+
     validacaoDaMeta.primeiroCampoInvalido.focus();
   }
 

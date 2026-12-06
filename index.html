@@ -449,7 +449,7 @@
             <div class="meta-da-proxima-corrida__campos">
               <div class="grupo-de-campo">
                 <label for="meta-distancia-km">
-                  Distância (km) <span class="campo-obrigatorio">obrigatório</span>
+                  Distância (km)
                 </label>
                 <input
                   id="meta-distancia-km"
@@ -470,8 +470,13 @@
                   aria-live="polite"
                 ></p>
               </div>
+              <details class="detalhes-da-prova">
+                <summary class="detalhes-da-prova__resumo">
+                  Detalhes da prova (opcional)
+                </summary>
+                <div class="detalhes-da-prova__campos">
               <div class="grupo-de-campo">
-                <label for="meta-nome-da-corrida">Nome da Corrida</label>
+                <label for="meta-nome-da-corrida">Nome da corrida (opcional)</label>
                 <input
                   id="meta-nome-da-corrida"
                   name="metaNomeDaCorrida"
@@ -487,7 +492,7 @@
                 ></p>
               </div>
               <div class="grupo-de-campo">
-                <label for="meta-local">Local</label>
+                <label for="meta-local">Local (opcional)</label>
                 <input
                   id="meta-local"
                   name="metaLocal"
@@ -503,7 +508,7 @@
                 ></p>
               </div>
               <div class="grupo-de-campo">
-                <label for="meta-data">Data</label>
+                <label for="meta-data">Data (opcional)</label>
                 <input
                   id="meta-data"
                   name="metaData"
@@ -520,9 +525,9 @@
                   aria-live="polite"
                 ></p>
               </div>
-              <div class="grupo-de-campo">
+              <div class="grupo-de-campo grupo-de-campo--horario-da-largada">
                 <label for="meta-horario-da-largada">
-                  Horário da Largada
+                  Horário da largada (opcional)
                 </label>
                 <button
                   id="meta-horario-da-largada"
@@ -540,6 +545,8 @@
                   aria-live="polite"
                 ></p>
               </div>
+                </div>
+              </details>
             </div>
           </section>
 
@@ -867,19 +874,19 @@
     <script type="importmap">
       {
         "imports": {
-        "./js/apresentacao-da-estimativa.js": "./js/apresentacao-da-estimativa.js?v=2026-12-05.4",
-        "./js/campos-da-planilha-de-tempos.js": "./js/campos-da-planilha-de-tempos.js?v=2026-12-05.4",
-        "./js/captura-da-ficha-de-analise.js": "./js/captura-da-ficha-de-analise.js?v=2026-12-05.4",
-        "./js/estimativa-de-ritmo.js": "./js/estimativa-de-ritmo.js?v=2026-12-05.4",
-        "./js/exportacao-da-ficha-de-analise.js": "./js/exportacao-da-ficha-de-analise.js?v=2026-12-05.4",
-        "./js/extracao-de-corridas.js": "./js/extracao-de-corridas.js?v=2026-12-05.4",
-        "./js/ficha-de-analise-exportavel.js": "./js/ficha-de-analise-exportavel.js?v=2026-12-05.4",
-        "./js/historico-de-ritmo.js": "./js/historico-de-ritmo.js?v=2026-12-05.4",
-        "./js/iniciais-do-atleta.js": "./js/iniciais-do-atleta.js?v=2026-12-05.4",
-        "./js/meta-da-proxima-corrida.js": "./js/meta-da-proxima-corrida.js?v=2026-12-05.4",
-        "./js/ritmo-pace.js": "./js/ritmo-pace.js?v=2026-12-05.4",
-        "./js/tempo-da-corrida.js": "./js/tempo-da-corrida.js?v=2026-12-05.4",
-        "./js/validacao-de-arquivos.js": "./js/validacao-de-arquivos.js?v=2026-12-05.4"
+        "./js/apresentacao-da-estimativa.js": "./js/apresentacao-da-estimativa.js?v=2026-12-05.5",
+        "./js/campos-da-planilha-de-tempos.js": "./js/campos-da-planilha-de-tempos.js?v=2026-12-05.5",
+        "./js/captura-da-ficha-de-analise.js": "./js/captura-da-ficha-de-analise.js?v=2026-12-05.5",
+        "./js/estimativa-de-ritmo.js": "./js/estimativa-de-ritmo.js?v=2026-12-05.5",
+        "./js/exportacao-da-ficha-de-analise.js": "./js/exportacao-da-ficha-de-analise.js?v=2026-12-05.5",
+        "./js/extracao-de-corridas.js": "./js/extracao-de-corridas.js?v=2026-12-05.5",
+        "./js/ficha-de-analise-exportavel.js": "./js/ficha-de-analise-exportavel.js?v=2026-12-05.5",
+        "./js/historico-de-ritmo.js": "./js/historico-de-ritmo.js?v=2026-12-05.5",
+        "./js/iniciais-do-atleta.js": "./js/iniciais-do-atleta.js?v=2026-12-05.5",
+        "./js/meta-da-proxima-corrida.js": "./js/meta-da-proxima-corrida.js?v=2026-12-05.5",
+        "./js/ritmo-pace.js": "./js/ritmo-pace.js?v=2026-12-05.5",
+        "./js/tempo-da-corrida.js": "./js/tempo-da-corrida.js?v=2026-12-05.5",
+        "./js/validacao-de-arquivos.js": "./js/validacao-de-arquivos.js?v=2026-12-05.5"
         }
       }
     </script>
@@ -934,7 +941,7 @@
         });
       })();
     </script>
-    <script type="module" src="js/tk01.js?v=2026-12-05.4"></script>
+    <script type="module" src="js/tk01.js?v=2026-12-05.5"></script>
     <script data-goatcounter="https://hitawana.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </body>
 </html>

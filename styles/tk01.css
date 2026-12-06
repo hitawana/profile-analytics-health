@@ -323,24 +323,14 @@ h1 {
   gap: var(--espaco-5);
 }
 
-.campo-obrigatorio {
-  margin-left: var(--espaco-1);
-  color: var(--cor-accent);
-  font-weight: 500;
-  letter-spacing: 0;
-  text-transform: none;
-}
-
 .grupo-de-campo > label,
 .entrada-de-dados > label {
   display: block;
   margin-bottom: var(--espaco-2);
   color: var(--cor-texto-secundario);
   font-family: var(--fonte-corpo);
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
 input[type="text"],
@@ -1333,6 +1323,76 @@ input[type="radio"] {
   gap: var(--espaco-4);
 }
 
+.detalhes-da-prova {
+  grid-column: 1 / -1;
+}
+
+.detalhes-da-prova__resumo {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-2);
+  width: fit-content;
+  min-height: var(--alvo-preferido);
+  color: var(--cor-accent);
+  font-family: var(--fonte-corpo);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.detalhes-da-prova__resumo::-webkit-details-marker {
+  display: none;
+}
+
+.detalhes-da-prova__resumo::before {
+  content: "";
+  width: 0.5em;
+  height: 0.5em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 160ms ease;
+}
+
+.detalhes-da-prova[open] > .detalhes-da-prova__resumo::before {
+  transform: rotate(45deg);
+}
+
+.detalhes-da-prova__resumo:focus-visible {
+  border-radius: var(--raio-medio);
+  outline: 2px solid var(--cor-accent);
+  outline-offset: 2px;
+}
+
+.detalhes-da-prova__campos {
+  display: grid;
+  gap: var(--espaco-4);
+  padding-top: var(--espaco-3);
+}
+
+.grupo-de-campo--horario-da-largada .seletor-de-tempo__gatilho {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-2);
+  min-height: var(--input-padrao);
+  color: var(--cor-texto-secundario);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.grupo-de-campo--horario-da-largada .seletor-de-tempo__gatilho::before {
+  content: "";
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  background: var(--cor-texto-secundario);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
 .acao-secundaria {
   width: fit-content;
   padding-inline: var(--espaco-4);
@@ -1693,6 +1753,10 @@ input[type="radio"] {
 
   #nome-ou-apelido {
     max-width: none;
+  }
+
+  .detalhes-da-prova__campos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .fonte-de-dados__opcoes {
